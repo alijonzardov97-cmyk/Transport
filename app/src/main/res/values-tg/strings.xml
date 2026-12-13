@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ВНИМАНИЕ: черновой перевод, обязательно проверить носителем языка. -->
+<resources>
+    <string name="app_name">Борбарӣ</string>
+    <string name="intro">Борҳои байни Тоҷикистон ва Русия. Фиристанда ва ронанда мустақиман шартнома мебанданд.</string>
+    <string name="phone">Рақами телефон</string>
+    <string name="i_am">Ман ҳастам</string>
+    <string name="role_sender">Фиристанда</string>
+    <string name="role_driver">Ронанда ё ширкат</string>
+    <string name="trust">Платформа маълумот медиҳад ва пулро барои боркашонӣ қабул намекунад.</string>
+    <string name="orders">Дархостҳо</string>
+    <string name="profile">Профил</string>
+    <string name="feed">Лента</string>
+    <string name="my_bids">Пешниҳодҳои ман</string>
+    <string name="new_order">Дархости нав</string>
+    <string name="from">Аз куҷо</string>
+    <string name="to">Ба куҷо</string>
+    <string name="cargo">Бор</string>
+    <string name="qty_kg">Вазн, кг</string>
+    <string name="qty_places">Шумораи ҷойҳо</string>
+    <string name="price_kg">Нарх, ₽ барои як кг</string>
+    <string name="price_place">Нарх, ₽ барои як ҷой</string>
+    <string name="per_kg">₽ барои кг</string>
+    <string name="per_place">₽ барои ҷой</string>
+    <string name="forbidden_title">Дар бор чизи манъшуда нест</string>
+    <string name="chk_forbidden">Бори манъшуда нест (аслиҳа, маводи мухаддир, моддаҳои тарканда)</string>
+    <string name="chk_dangerous">Бори хатарнок бе ҳуҷҷат нест (газ, сӯзишворӣ, кимиё)</string>
+    <string name="chk_permit">Молҳое, ки иҷозат ё сертификат талаб мекунанд, нестанд ё ба расмият дароварда шудаанд</string>
+    <string name="chk_honest">Тавсиф ва арзиши борро ҳалолона навиштам</string>
+    <string name="publish">Нашри дархост</string>
+    <string name="bids_title">Пешниҳодҳои ронандагон</string>
+    <string name="choose">Интихоб</string>
+    <string name="send_bid">Нарх пешниҳод кардан</string>
+    <string name="inventory">Рӯйхати аксӣ</string>
+    <string name="take_photo">Акс гирифтан</string>
+    <string name="confirm_inventory">Рӯйхатро тасдиқ мекунам</string>
+    <string name="chat">Чат</string>
+    <string name="message">Паём</string>
+    <string name="send">Фиристодан</string>
+    <string name="voice">Овоз</string>
+    <string name="verification">Санҷиши ҳуҷҷатҳо</string>
+    <string name="doc_passport">Шиносанома</string>
+    <string name="doc_license">Гувоҳномаи ронандагӣ</string>
+    <string name="doc_vehicle">Ҳуҷҷатҳои мошин</string>
+    <string name="doc_permit">Иҷозат барои боркашонии байналмилалӣ</string>
+    <string name="upload">Боркунӣ</string>
+    <string name="status_review">Дар санҷиш</string>
+    <string name="stage_assigned">Таъин шуд</string>
+    <string name="stage_loaded">Бор қабул шуд</string>
+    <string name="stage_border_ru_kz">Сарҳади РФ/ҚЗ</string>
+    <string name="stage_border_kz_uz">Сарҳади ҚЗ/ЎЗ</string>
+    <string name="stage_border_uz_tj">Сарҳади ЎЗ/ҶТ</string>
+    <string name="stage_arrived">Омад</string>
+    <string name="stage_delivered">Расонида шуд</string>
+    <string name="language">Забон</string>
+    <string name="location_title">Рейс ҷараён дорад: интиқоли ҷойгиршавӣ</string>
+</resources>
