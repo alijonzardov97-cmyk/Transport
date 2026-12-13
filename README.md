@@ -24,3 +24,6 @@
 
 ## Сборка
 Открыть в Android Studio (JDK 17), синхронизировать Gradle, запустить `app`.
+
+## Сервер
+См. `server/README.md`.
